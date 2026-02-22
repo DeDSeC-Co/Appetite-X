@@ -1,0 +1,108 @@
+/* Global Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header & Navigation */
+h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* "Go to Cart" Link */
+a[href*="show_cart"] {
+    align-self: flex-start;
+    width: auto;
+    max-width: 1100px;
+    margin-bottom: 2rem;
+    color: #888;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 4px;
+    transition: color 0.2s;
+}
+
+a[href*="show_cart"]:hover {
+    color: #FFF;
+    border-color: #FFF;
+}
+
+/* Menu Table */
+table {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background-color: #121212;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #1A1A1A;
+}
+
+th {
+    background-color: #1A1A1A;
+    color: #888;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #1A1A1A;
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+/* Item Image */
+img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+/* Add to Cart Link (Button style) */
+a[href*="add_to_cart"] {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #000;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    transition: opacity 0.2s;
+}
+
+a[href*="add_to_cart"]:hover {
+    opacity: 0.85;
+}
+
+/* Reset table border attribute */
+table[border="1"] {
+    border: 1px solid #1A1A1A;
+}

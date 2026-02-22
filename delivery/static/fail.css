@@ -1,0 +1,56 @@
+/* Global Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Error Container */
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 400;
+    color: #FF4B4B; /* Subtle Red for Error */
+    margin-bottom: 1rem;
+}
+
+p {
+    background-color: #121212;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 1px solid #1A1A1A;
+    color: #888;
+    max-width: 400px;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+/* Optional: Add a link back to login if you want to be user-friendly */
+a {
+    margin-top: 2rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+    transition: opacity 0.2s;
+}
+
+a:hover {
+    opacity: 0.7;
+}

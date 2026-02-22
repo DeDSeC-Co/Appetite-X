@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Added to Cart</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'added_to_cart.css' %}">
+</head>
+<body>
+
+    <h2>Item added to cart!</h2>
+    <p>User: {{ username }}</p>
+
+    <a href="{% url 'show_cart' username %}">Go to Cart</a>
+    <br><br>
+    <a href="javascript:history.back()">Back to Menu</a>
+
+</body>
+</html>
